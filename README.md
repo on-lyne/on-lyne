@@ -1,9 +1,7 @@
   <div align="center">
 
-  
-<img src="https://i.postimg.cc/0Q3vdss8/240px-Mina-Render.png" align="center" alt="daww" />
-
-${{\color{#C08080}{\textsf{　　　　15 and under dont int on pt　　　}}}}$  <br/>
-wow I block freely｡  <br/>
+${{\color{#a70a2d}{\textsf{　　　　15 and under dont int on pt　　　}}}}$  <br/>
+I block freely｡  <br/>
   <br/>
   <br/> 
+  <img src="https://cdn.deadlock.wiki/thumb/Mina_Render.png/832px-Mina_Render.png" height="500" align="right" alt="mina" />
