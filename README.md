@@ -8,4 +8,4 @@ ${{\color{#a70a2d}{\textsf{　　　　No dni　　　}}}}$  <br/>
 I block freely  <br/>
   <br/>
   <br/> 
-  <img src="https://cdn.deadlock.wiki/thumb/Mina_Render.png/832px-Mina_Render.png" height="500" align="right" alt="mina" />
+  <img src="https://cdn.deadlock.wiki/thumb/Mina_Render.png/832px-Mina_Render.png" height="300" align="right" alt="mina" />
