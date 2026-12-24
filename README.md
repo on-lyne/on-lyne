@@ -1,4 +1,8 @@
   <div align="center">
+    <img src="https://cdn.deadlock.wiki/Love_Bites.png" height="60" align="center" alt="lovebites" />
+    
+ <br/>
+ <br/>
 
 ${{\color{#a70a2d}{\textsf{　　　　15 and under dont int on pt　　　}}}}$  <br/>
 I block freely｡  <br/>
