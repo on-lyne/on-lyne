@@ -4,7 +4,7 @@
  <br/>
  <br/>
 
-${{\color{#a70a2d}{\textsf{　　　　15 and under dont int on pt　　　}}}}$  <br/>
+-14 dni ${{\color{#a70a2d}{\textsf{　　　　15 thin ice　　　}}}}$  <br/>
 I block freely｡  <br/>
   <br/>
   <br/> 
