@@ -4,7 +4,7 @@
  <br/>
  <br/>
 
--14 dni ${{\color{#a70a2d}{\textsf{　　　　15 thin ice　　　}}}}$  <br/>
+${{\color{#a70a2d}{\textsf{　　　　no dni　　　}}}}$  <br/>
 I block freely｡  <br/>
   <br/>
   <br/> 
