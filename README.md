@@ -7,7 +7,7 @@
 ${{\color{#a70a2d}{\textsf{　　　　No dni　　　}}}}$  <br/>
 I block freely  <br/>
 ${{\color{#a70a2d}{\textsf{　　　  Act normal around me　　　}}}}$  <br/>
-I like watching trolls on pt, if you are one, Im probably laughing at you ＠＾◡＾ or not, I have a life <br/>
+4NOIR <br/>
 ${{\color{#a70a2d}{\textsf{　　　　𓂃　　 ゛﹒🩸　　　}}}}$  <br/>
    
   <br/> 
