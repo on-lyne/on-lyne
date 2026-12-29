@@ -8,6 +8,8 @@ ${{\color{#a70a2d}{\textsf{　　　　No dni　　　}}}}$  <br/>
 I block freely  <br/>
 ${{\color{#a70a2d}{\textsf{　　　  Act normal around me　　　}}}}$  <br/>
 4NOIR <br/>
+<br/>
+[pt-everypony](https://github.com/pt-everypony) 。<br/>
 ${{\color{#a70a2d}{\textsf{　　　　𓂃　　 ゛﹒🩸　　　}}}}$  <br/>
    
   <br/> 
